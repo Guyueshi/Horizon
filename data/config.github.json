@@ -43,26 +43,26 @@
         "type": "repo_releases",
         "owner": "vllm-project",
         "repo": "vllm",
-        "enabled": true,
+        "enabled": false,
         "profile": "tech-news"
       },
       {
         "type": "repo_releases",
         "owner": "sgl-project",
         "repo": "sglang",
-        "enabled": true,
+        "enabled": false,
         "profile": "tech-news"
       },
       {
         "type": "repo_releases",
         "owner": "triton-lang",
         "repo": "triton",
-        "enabled": true,
+        "enabled": false,
         "profile": "tech-news"
       },
       {
         "type": "trending",
-        "enabled": true,
+        "enabled": false,
         "category": "github-trending",
         "profile": "tech-news"
       }
@@ -84,7 +84,7 @@
       {
         "name": "vLLM Blog",
         "url": "https://vllm.ai/blog/rss.xml",
-        "enabled": true,
+        "enabled": false,
         "category": "llm-inference",
         "profile": "tech-blog",
         "content_extractor": "trafilatura"
@@ -92,7 +92,7 @@
       {
         "name": "Sean Goedecke",
         "url": "https://www.seangoedecke.com/rss.xml",
-        "enabled": true,
+        "enabled": false,
         "category": "software-engineering",
         "profile": "tech-blog",
         "content_extractor": "trafilatura"
@@ -113,6 +113,46 @@
         "profile": "tech-news"
       },
       {
+        "name": "SpaceNews",
+        "url": "https://spacenews.com/feed/",
+        "enabled": true,
+        "category": "commercial-aerospace",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "NASASpaceflight",
+        "url": "https://www.nasaspaceflight.com/feed/",
+        "enabled": true,
+        "category": "spaceflight",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "TESLARATI",
+        "url": "https://www.teslarati.com/feed/",
+        "enabled": true,
+        "category": "spacex-tesla",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Aerospace America",
+        "url": "https://aerospaceamerica.aiaa.org/feed/",
+        "enabled": true,
+        "category": "aerospace-manufacturing",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "FlightGlobal",
+        "url": "https://www.flightglobal.com/feed",
+        "enabled": true,
+        "category": "aerospace-manufacturing",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
         "name": "LWN.net",
         "url": "https://lwn.net/headlines/full_text?key=${LWN_KEY}",
         "enabled": false,
@@ -121,11 +161,11 @@
       }
     ],
     "reddit": {
-      "enabled": true,
+      "enabled": false,
       "subreddits": [
         {
           "subreddit": "MachineLearning",
-          "enabled": true,
+          "enabled": false,
           "sort": "hot",
           "time_filter": "day",
           "fetch_limit": 10,
@@ -134,7 +174,7 @@
         },
         {
           "subreddit": "LocalLLaMA",
-          "enabled": true,
+          "enabled": false,
           "sort": "hot",
           "time_filter": "day",
           "fetch_limit": 10,
