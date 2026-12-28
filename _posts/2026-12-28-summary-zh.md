@@ -6,77 +6,61 @@ lang: zh
 ---
 
 {% raw %}
-> 从 42 条内容中筛选出 4 条重要资讯。
+> 从 44 条内容中筛选出 3 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [开源文档解析工具 MinerU 将复杂文件转换为大模型就绪格式](#item-tech-news-1) ⭐️ 7.0/10
-2. [NVIDIA Warp：用于 GPU 加速仿真与机器学习的 Python 框架](#item-tech-news-2) ⭐️ 7.0/10
-3. [SHA-512 降轮碰撞攻击新研究](#item-tech-news-3) ⭐️ 7.0/10
-4. [JSON Huang：用于在 GPU 上解析 JSON 的新算法与库](#item-tech-news-4) ⭐️ 7.0/10
+1. [Anthropic 工程师确认 Claude Desktop 包含加密二进制文件](#item-tech-news-1) ⭐️ 8.0/10
+2. [opendatalab 推出 MinerU：将复杂文档转换为大模型就绪的 Markdown 和 JSON 格式](#item-tech-news-2) ⭐️ 7.0/10
+3. [M4 Max 运行 Linux：电池续航提升达 2.8 倍](#item-tech-news-3) ⭐️ 7.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [开源文档解析工具 MinerU 将复杂文件转换为大模型就绪格式](https://github.com/opendatalab/MinerU) ⭐️ 7.0/10
+### [Anthropic 工程师确认 Claude Desktop 包含加密二进制文件](https://twitter.com/addyosmani/status/2137276318526148657) ⭐️ 8.0/10
 
-opendatalab 推出的开源 Python 工具 MinerU 能够将 PDF 和 Office 等复杂文档转换为清洗后的 Markdown 或 JSON 格式，以便直接用于大语言模型和智能体工作流。该仓库在 GitHub 上备受关注，已累计获得 87,316 枚星标，并在近期单日新增 963 枚星标。
+Anthropic 的一名工程师证实，Claude Desktop 应用程序中包含一个加密的二进制文件，需要通过服务器端解密机制来运行。这一设计引发了社区对 AI 桌面应用透明度以及数据回传安全性的广泛担忧。
 
-github · opendatalab · 12月28日 02:44
+hackernews · stefan\_ · 12月28日 02:32 · [社区讨论](https://news.ycombinator.com/item?id=51080837)
 
-**「背景」** 在开发大语言模型应用和智能体时，如何从版面复杂的 PDF 或办公文档中高精度提取文本、表格和结构化数据长期以来一直是数据预处理的主要瓶颈之一。
+**「背景」** 现代 AI 桌面应用程序通常将部分逻辑或代理工具打包分发到用户本地运行，这使得代码的可审查性和客户端遥测机制备受开发者关注。
 
-**标签**: `#artificial intelligence`, `#open source`, `#data processing`, `#document parsing`, `#python`
+**「社区讨论」** 评论指出该加密二进制文件没有本地解密密钥，且解密令牌及后续回传数据均经服务器端处理，无法直接通过本地网络流量进行审查。部分用户批评这种做法破坏了软件透明度，并担忧具备本地 shell 执行权限的 AI 代理可能带来的安全风险。
+
+**标签**: `#artificial intelligence`, `#security`, `#software engineering`, `#desktop applications`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [NVIDIA Warp：用于 GPU 加速仿真与机器学习的 Python 框架](https://github.com/NVIDIA/warp) ⭐️ 7.0/10
+### [opendatalab 推出 MinerU：将复杂文档转换为大模型就绪的 Markdown 和 JSON 格式](https://github.com/opendatalab/MinerU) ⭐️ 7.0/10
 
-NVIDIA 推出 Warp 框架，这是一个专为 GPU 加速仿真、机器人学和机器学习工作流设计的 Python 框架。该仓库在 GitHub 日榜上获得关注，累计获得超过 8,100 枚星标。它主要服务于需要高性能并行计算和物理仿真的技术从业者。
+opendatalab 推出了开源 Python 工具 MinerU，用于将 PDF 和 Office 等复杂文档转换为适合大语言模型和智能体工作流的干净 Markdown 与 JSON 格式。该项目在 GitHub 上获得了超过 87,000 枚星标，并在单日内增长了 963 枚星标，成为人工智能数据预处理流程中的热门实用工具。
 
-github · NVIDIA · 12月28日 02:44
+github · opendatalab · 12月28日 05:35
 
-**「背景」** 在图形学、机器人学和物理模拟领域，传统的 Python 代码在处理高密度数值计算时往往面临性能瓶颈，通常需要借助底层编译或复杂的 GPU 编程接口来实现实时仿真。
+**「背景」** 在构建基于大语言模型的智能体和数据处理管道时，从 PDF 等复杂非结构化文档中准确提取文本和结构化数据长期以来一直是技术瓶颈。开发者通常需要专门的解析工具来将这些混合了图表与排版的专有格式转化为机器可读的轻量级格式。
 
-**标签**: `#Python`, `#GPU Acceleration`, `#Machine Learning`, `#Robotics`, `#Simulation`
+**「影响」** 开发人员和数据工程师可以直接集成该 Python 工具，简化文档数据的清洗流程，从而提高大语言模型检索增强生成（RAG）和智能体应用的数据质量。
+
+**标签**: `#Artificial Intelligence`, `#Data Engineering`, `#Open Source`, `#Python`, `#Document Processing`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [SHA-512 降轮碰撞攻击新研究](https://eprint.iacr.org/2026/3595) ⭐️ 7.0/10
+### [M4 Max 运行 Linux：电池续航提升达 2.8 倍](https://axxzywastaken.github.io/aurora-feed/) ⭐️ 7.0/10
 
-学术研究详细介绍了针对 SHA-512 降轮变体的加速碰撞攻击进展。虽然完整的 80 轮 SHA-512 算法未被破解，但研究显示针对 38 轮的碰撞攻击复杂度显著下降，并指出相关方法同样适用于 38 至 39 轮的 SHA-256。
+社区分析与讨论显示，在苹果 M4 Max 硬件上运行 Linux 可带来显著的能效提升与电池续航改善。实测表明，Linux 的待机功耗为 2.56W，相比 macOS 的 4.78W 降低了 46%，静态桌面下可实现零 GPU 唤醒并将后台工作交由能效核心处理。不过，2.8 倍的续航提升在低屏幕亮度下测得，且实测样本较短，在提高亮度时实际比例会受到背光功耗的影响。
 
-hackernews · quantumauditlab · 12月27日 11:10 · [社区讨论](https://news.ycombinator.com/item?id=51072633)
+hackernews · cwaffles · 12月28日 00:56 · [社区讨论](https://news.ycombinator.com/item?id=51080048)
 
-**「背景」** SHA-512 是由美国国家标准与技术研究院（NIST）于 2001 年发布的安全哈希算法 SHA-2 家族成员，标准完整版本共包含 80 轮。密码学界长期通过研究减少轮数的简化版本，来评估算法的整体安全边际与抗密码分析能力。
+**「背景」** 苹果的 M4 Max 芯片采用统一内存架构和异构核心设计，但在原生 macOS 系统之外运行 Linux 需要解决驱动适配与底层硬件控制等技术挑战。
 
-**「影响」** 尽管 38 轮攻击距离威胁完整的 80 轮 SHA-512 尚有很大差距，但攻击复杂度的快速下降表明需要持续监控哈希算法的安全边际。
+**「社区讨论」** 评论者指出，如果这些能效数据能够持续保持，将使运行 Linux 的 MacBook 成为极具吸引力的开发者笔记本。另有开发者推测，运行 Linux 或许还能绕过苹果对硬件全内存排序（TSO）仅限 Rosetta 使用的官方限制。
 
-**「社区讨论」** 评论指出，虽然完整算法未被攻破，但过去两年中降轮攻击的进展速度显著，例如 38 轮攻击的算力成本已大幅降低。不过，也有观点认为 SHA-512 拥有 80 轮且已存在 25 年，这些降轮攻击距离攻破完整算法仍有极大的安全鸿沟。
-
-**标签**: `#cryptography`, `#security`, `#sha-512`, `#research`
-
----
-
-<a id="item-tech-news-4"></a>
-### [JSON Huang：用于在 GPU 上解析 JSON 的新算法与库](http://chunkofcoal.com/posts/gpu-json/) ⭐️ 7.0/10
-
-开发者推出了名为 JSON Huang 的 GPU JSON 解析算法及关联开源库 pleasant，旨在通过 GPU 实现高效的 JSON 解析。作者正致力于优化该解析器，以期在原始吞吐量和能效上超越 simdjson。
-
-hackernews · matthewmatthew · 12月27日 16:51 · [社区讨论](https://news.ycombinator.com/item?id=51075712)
-
-**「背景」** JSON 解析传统上主要在 CPU 上进行，利用 SIMD 指令集（如 simdjson）来加速处理。而在 GPU 上进行解析则需要借助并行扫描等并行计算原语来处理串行的 JSON 结构。
-
-**「影响」** 对于需要处理海量 JSON 数据并希望打通 GPU 分析管线的开发者而言，该项目提供了一种新的 GPU 解析途径，但其实际收益仍取决于文件大小、批处理规模以及数据传输开销。
-
-**「社区讨论」** 社区成员讨论了针对小文件时 GPU 解析由于开销导致的局限性，并将其与现有工具（如 simdjson、cuJSON 以及带有 GPU 后端的 StringZilla）进行了对比。同时，评论者也赞赏了该算法对前缀和与单子（monads）状态机的清晰解释。
-
-**标签**: `#GPU`, `#JSON`, `#Algorithms`, `#Performance`, `#Open Source`
+**标签**: `#Linux`, `#Apple Silicon`, `#Hardware`, `#Power Efficiency`, `#Developer Laptops`
 
 ---
 {% endraw %}
