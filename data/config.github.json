@@ -147,7 +147,7 @@
       {
         "name": "FlightGlobal",
         "url": "https://www.flightglobal.com/feed",
-        "enabled": true,
+        "enabled": false,
         "category": "aerospace-manufacturing",
         "profile": "tech-news",
         "content_extractor": "trafilatura"
