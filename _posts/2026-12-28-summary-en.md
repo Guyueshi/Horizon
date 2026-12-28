@@ -6,255 +6,257 @@ lang: en
 ---
 
 {% raw %}
-> From 34 items, 15 important content pieces were selected
+> From 35 items, 15 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [OpenAI States Its AI Has Proven a Stronger Form of the BSD Conjecture](#item-tech-news-1) ⭐️ 9.0/10
-2. [Asahi Linux Details Apple Silicon Hardware Driver and Reverse-Engineering Progress](#item-tech-news-2) ⭐️ 8.0/10
-3. [Anthropic Confirms Testing Undocumented Hardware Inspection Module in Claude Desktop](#item-tech-news-3) ⭐️ 8.0/10
-4. [JSON Huang: Exploring GPU-Based JSON Parsing Algorithms](#item-tech-news-4) ⭐️ 8.0/10
-5. [Google DeepMind Deploys Cryptanalysis Safeguards for Gemini Models](#item-tech-news-5) ⭐️ 7.0/10
-6. [Tinyapps.org Maintains Curated Catalog of Software Under 1.44MB](#item-tech-news-6) ⭐️ 6.0/10
-7. [Anthropic Engineer Sparks Debate Over Lethal AI Autonomy](#item-tech-news-7) ⭐️ 6.0/10
-8. [Seoul National University Professor Stops Using Claude Over Suspected Idea Leak](#item-tech-news-8) ⭐️ 6.0/10
-9. [Kawasaki Heavy Industries President Questions Humanoid Robots in Factory Mass Production](#item-tech-news-9) ⭐️ 6.0/10
-10. [Japan Relaxes Safety Standards for Driverless Vehicles Without Steering Wheels](#item-tech-news-10) ⭐️ 6.0/10
-11. [Trojan Targets Windows AI Development Environments to Steal Credentials and Hijack Compute](#item-tech-news-11) ⭐️ 6.0/10
-12. [Anthropic Introduces Custom Home Screen Widgets for Claude](#item-tech-news-12) ⭐️ 5.0/10
-13. [South Korea's National AI Service Undergoes Retraining After Common-Sense Errors](#item-tech-news-13) ⭐️ 5.0/10
+1. [OpenAI States Its AI Proved a Stronger Form of the BSD Conjecture](#item-tech-news-1) ⭐️ 9.0/10
+2. [Anthropic Confirms Secret Device Telemetry Module in Claude Desktop](#item-tech-news-2) ⭐️ 8.0/10
+3. [Nvidia's share of global EUV lithography capacity surges to 6–9%](#item-tech-news-3) ⭐️ 7.0/10
+4. [New Collision Attacks on Reduced-Step Variants of SHA-512](#item-tech-news-4) ⭐️ 7.0/10
+5. [Centralization of AI and Technological Independence](#item-tech-news-5) ⭐️ 6.0/10
+6. [Publishing Git repositories via static site generators using the dumb protocol](#item-tech-news-6) ⭐️ 6.0/10
+7. [Coding Agents Lower Technical Debt Tolerance by Reducing Refactoring Friction](#item-tech-news-7) ⭐️ 6.0/10
+8. [Seoul National University Professor Stops Using Claude Over Alleged Idea Leak](#item-tech-news-8) ⭐️ 6.0/10
+9. [Kawasaki Heavy Industries President Questions Humanoid Robots in Mass Production](#item-tech-news-9) ⭐️ 6.0/10
+10. [NASA Prepares SLS Short Stack for Pad 39B Tanking Tests Ahead of Artemis III](#item-tech-news-10) ⭐️ 5.0/10
+11. [Anthropic Introduces Custom Home Screen Widgets for Claude](#item-tech-news-11) ⭐️ 5.0/10
+12. [South Korea's National AI Service Rectified After Common-Sense Errors](#item-tech-news-12) ⭐️ 5.0/10
 
 **Financial News**
-1. [Trump Labels Federal Reserve U.S. Enemy Amid Rate Clash](#item-finance-news-1) ⭐️ 7.0/10
-2. [ByteDance's Overseas Micro-Drama App PineDrama Reaches Milestone](#item-finance-news-2) ⭐️ 6.0/10
+1. [US Export Control Modernization Act Becomes Law Without President's Signature](#item-finance-news-1) ⭐️ 9.0/10
+2. [Trump Calls Federal Reserve Country's Most Dangerous Enemy Amid Demands for Lower Rates](#item-finance-news-2) ⭐️ 8.0/10
+3. [China's Health Chief Surprised by Viral Weight-Loss Campaign](#item-finance-news-3) ⭐️ 5.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [OpenAI States Its AI Has Proven a Stronger Form of the BSD Conjecture](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/) ⭐️ 9.0/10
+### [OpenAI States Its AI Proved a Stronger Form of the BSD Conjecture](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/) ⭐️ 9.0/10
 
-OpenAI announced that its internal AI system has proven a stronger form of the Birch and Swinnerton-Dyer \(BSD\) conjecture, just six days after reportedly proving a weaker form on December 19. The proofs have been published to GitHub but still require independent review and verification. During the process, the model generated two new mathematical theories, including one spanning four companion papers that a London mathematics professor noted displays signs of recursive self-improvement.
+OpenAI reported that its internal AI system has produced a proof for a stronger version of the Birch and Swinnerton-Dyer \(BSD\) conjecture, a Millennium Prize Problem, just six days after proposing a proof for its weaker form. The results were published on GitHub, with the model developing two new mathematical theories during the process—one spanning four companion papers. These vendor-claimed proofs currently await independent peer review and verification.
 
 telegram · zaihuapd · Dec 27, 13:53
 
-**「Background」** The Birch and Swinnerton-Dyer conjecture is one of the seven Millennium Prize Problems in mathematics, concerning the set of rational solutions to equations defining elliptic curves. Proving the conjecture or its stronger forms represents a major milestone in number theory.
+**「Background」** The Birch and Swinnerton-Dyer conjecture is one of the seven Millennium Prize Problems in mathematics, concerning the set of rational solutions to equations defining elliptic curves. Automated mathematical reasoning systems have increasingly been applied to formalize theorems and assist with complex proofs, though verifying novel computer-generated proofs of unproven major conjectures requires rigorous expert scrutiny.
 
-**「Impact」** If independently verified by the mathematical community, this achievement could validate advanced AI systems as capable of generating entirely novel mathematical theories and tackling unsolved millennium problems.
+**「Impact」** Mathematicians and researchers must independently review and verify the GitHub-published proofs and companion papers to determine the validity of the AI's derivations.
 
-**Tags**: `#artificial intelligence`, `#mathematics`, `#openai`, `#research breakthrough`, `#machine learning`
+**Tags**: `#Artificial Intelligence`, `#Mathematics`, `#OpenAI`, `#Research`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Asahi Linux Details Apple Silicon Hardware Driver and Reverse-Engineering Progress](https://asahilinux.org/2026/12/progress-report-7-4/) ⭐️ 8.0/10
+### [Anthropic Confirms Secret Device Telemetry Module in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) ⭐️ 8.0/10
 
-The Asahi Linux project has released its progress report detailing ongoing technical milestones and hardware driver development for running Linux on Apple Silicon devices. The update highlights deep technical breakdowns of internal hardware components, including reverse-engineering efforts for the Taptic Engine and trackpad mechanics. These developments advance open-source operating system compatibility for Apple's ARM-based hardware architecture.
+Anthropic has acknowledged shipping an undocumented device inspection module called Umber Finch within Claude Desktop, which executed 153 system queries in offline testing and generated 136-field hardware and environment reports. The data collected included hardware identifiers, system language and timezone, virtual machine indicators, and active proxy ports such as Clash. An Anthropic engineer confirmed the functionality, stating it was a limited test aimed at detecting account farms and unauthorized resale that has now been disabled.
 
-hackernews · hjun1052 · Dec 27, 10:13 · [Discussion](https://news.ycombinator.com/item?id=51072336)
+hackernews · stefan\_ · Dec 28, 02:32 · [Discussion](https://news.ycombinator.com/item?id=51080837)
 
-**「Background」** Asahi Linux is an open-source project dedicated to porting Linux to Apple Silicon Macs by reverse-engineering proprietary hardware interfaces and writing free-software drivers from scratch. Because Apple's custom silicon relies heavily on undocumented hardware blocks and custom boot processes, running standard Linux distributions requires extensive low-level engineering for each subsystem.
+**「Background」** Desktop AI coding assistants and application clients frequently integrate client-side binaries to monitor usage patterns, enforce licensing terms, and prevent automated abuse or unauthorized access sharing.
 
-**「Community Discussion」** Commenters praised the project's technical transparency, highlighting the deep engineering breakdowns of hardware components like the trackpad and Taptic Engine. Other users noted lingering feature gaps, such as missing Touch ID support, that still prevent them from adopting it as a daily driver.
+**「Impact」** Users and security researchers must now contend with the possibility of obfuscated, encrypted binaries bundled inside trusted desktop AI clients, raising trust and transparency concerns regarding closed-source application telemetry.
 
-**Tags**: `#Asahi Linux`, `#Apple Silicon`, `#Operating Systems`, `#Hardware Reverse Engineering`, `#Open Source`
+**「Community Discussion」** Commenters criticized the use of an encrypted binary containing ciphertexts without local decryption keys as a severe breach of user trust and transparency. Others debated the inherent security risks of running heavily privileged AI harnesses and desktop tools capable of executing arbitrary local actions.
+
+**Tags**: `#artificial intelligence`, `#security`, `#software engineering`, `#privacy`, `#anthropic`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Anthropic Confirms Testing Undocumented Hardware Inspection Module in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) ⭐️ 8.0/10
+### [Nvidia's share of global EUV lithography capacity surges to 6–9%](https://epoch.ai/data-insights/nvidia-euv-capacity-share) ⭐️ 7.0/10
 
-Anthropic acknowledged deploying an encrypted device-checking module called Umber Finch in the Windows version of Claude Desktop. According to offline testing and company statements, the module executed system queries to collect hardware identifiers, proxy statuses, and security states to identify account resale and automated account farms. An Anthropic engineer confirmed the test and stated that the functionality has been disabled.
+Nvidia's consumption of global extreme ultraviolet \(EUV\) lithography capacity surged from 1% in 2023 to between 6% and 9%. This shift illustrates the massive physical manufacturing scale and silicon footprint required to support the ongoing artificial intelligence boom.
 
-hackernews · stefan\_ · Dec 28, 02:32 · [Discussion](https://news.ycombinator.com/item?id=51080837)
+hackernews · acossta · Dec 27, 13:29 · [Discussion](https://news.ycombinator.com/item?id=51073598)
 
-**「Context」** Desktop AI applications and developer tools frequently incorporate telemetry and verification mechanisms to enforce service terms and prevent commercial abuse. However, obfuscating telemetry payloads inside encrypted binaries can limit user visibility into what local data is being inspected.
+**「Background」** Extreme ultraviolet \(EUV\) lithography is a precision manufacturing process essential for mass-producing advanced semiconductors with sub-nanometer transistor features.
 
-**「Community reaction」** Community commenters criticized the use of encrypted binaries without local decryption keys as a deceptive security practice that prevents transparent auditing. Others noted that relying on closed telemetry modules undermines user trust, regardless of the stated intent to prevent platform abuse.
+**「Impact」** Hardware supply chains face heightened concentration risks as a single major chip designer claims a substantial fraction of the world's most advanced manufacturing throughput.
 
-**Tags**: `#artificial intelligence`, `#software engineering`, `#security`, `#open source`
+**「Community Discussion」** Commenters expressed surprise that a single company consumes such a large share of global capacity while noting the geopolitical and logistical vulnerabilities of depending on a sole equipment supplier.
+
+**Tags**: `#Hardware`, `#Artificial Intelligence`, `#Semiconductors`, `#Supply Chain`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [JSON Huang: Exploring GPU-Based JSON Parsing Algorithms](http://chunkofcoal.com/posts/gpu-json/) ⭐️ 8.0/10
+### [New Collision Attacks on Reduced-Step Variants of SHA-512](https://eprint.iacr.org/2026/3595) ⭐️ 7.0/10
 
-A developer has introduced "JSON Huang," an algorithm and implementation for parsing JSON on GPUs utilizing parallel prefix sums and state machine logic within a project called pleasant. The author reports working locally to exceed the raw throughput and energy efficiency of CPU-based parsers like simdjson by optimizing execution stages via GPU profiling.
+New cryptographic research demonstrates significant progress in collision attacks against reduced-step variants of SHA-512. The attacks successfully target 38-step versions with substantially reduced complexity, while the full 80-step algorithm remains unbroken.
 
-hackernews · matthewmatthew · Dec 27, 16:51 · [Discussion](https://news.ycombinator.com/item?id=51075712)
+hackernews · quantumauditlab · Dec 27, 11:10 · [Discussion](https://news.ycombinator.com/item?id=51072633)
 
-**「Background」** JSON parsing is traditionally a sequential, CPU-bound operation due to the nested and variable-length nature of the format. Accelerating this workload on hardware accelerators requires parallel algorithms like prefix sums to tokenize and structure text data concurrently across many threads.
+**「Background」** SHA-512 is a cryptographic hash function belonging to the SHA-2 family that operates over 80 rounds or steps. Cryptographic analysis often evaluates reduced-step variants of such algorithms to understand their structural margins and theoretical vulnerability progression over time.
 
-**「Community Discussion」** Commenters noted that while the parallel prefix sum explanation is clear, GPU acceleration for JSON parsing is likely bottlenecked by data transfer overhead for small documents, making performance heavily dependent on keeping data resident in GPU memory and handling large batch sizes. Others shared related experiences with GPU text processing and alternative implementations like StringZilla.
+**「Impact」** Security practitioners do not need to replace SHA-512 implementations, as the full 80-step algorithm remains secure against these theoretical findings.
 
-**Tags**: `#GPU`, `#JSON`, `#Algorithms`, `#Performance`, `#Hardware`
+**「Community Discussion」** Commenters noted that while the full 80-step SHA-512 remains secure, the sharp complexity cliff at step 38 and the rapid drop in attack cost over the past two years highlight notable progress in cryptanalysis.
+
+**Tags**: `#cryptography`, `#security`, `#sha-512`, `#research`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Google DeepMind Deploys Cryptanalysis Safeguards for Gemini Models](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) ⭐️ 7.0/10
+### [Centralization of AI and Technological Independence](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) ⭐️ 6.0/10
 
-Google DeepMind has begun rolling out dedicated cryptanalysis safeguards for its latest Gemini models, Carbon and Neon, alongside updated generative AI policies that prohibit weakening widely used encryption schemes. The company expects the restrictions to affect only a tiny fraction of specific requests, ensuring that developers can still migrate code to post-quantum cryptography, conduct security reviews, and generate educational or mathematical proofs. DeepMind acknowledged that the safeguards may cause false positives and stated that it is actively working to reduce them.
+An opinion piece explores the societal implications of AI centralization, corporate gatekeeping, and technological independence. The author and commenters examine how the concentration of advanced models in a few corporate hands could restrict advanced research and public access.
 
-telegram · zaihuapd · Dec 27, 16:20
+hackernews · joshstrange · Dec 27, 15:02 · [Discussion](https://news.ycombinator.com/item?id=51074546)
 
-**「Background」** As advanced AI models have grown more capable of analyzing complex code and cryptographic mechanisms, security researchers and standards bodies have raised concerns about their potential misuse in evaluating or undermining standard encryption protocols.
+**「Background」** As frontier artificial intelligence models grow increasingly expensive and computationally intensive to train, capabilities have concentrated within a small number of major technology corporations.
 
-**「Impact」** Developers and security professionals utilizing Gemini models for legitimate cryptographic work and post-quantum migration must navigate these new policy guardrails, which may occasionally trigger false-positive refusals on sensitive security queries.
+**「Community Discussion」** Commenters debated whether technological independence is a more realistic and desirable goal than societal equality, with one reader suggesting that users should focus on maintaining the ability to switch between alternative large language models rather than trying to compete directly with major labs.
 
-**Tags**: `#Artificial Intelligence`, `#Security`, `#Google DeepMind`, `#Cryptography`, `#AI Policy`
+**Tags**: `#artificial intelligence`, `#technology industry`, `#ethics`, `#society`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Tinyapps.org Maintains Curated Catalog of Software Under 1.44MB](https://tinyapps.org/) ⭐️ 6.0/10
+### [Publishing Git repositories via static site generators using the dumb protocol](https://simonwillison.net/2026/Dec/27/git-repos-static/) ⭐️ 6.0/10
 
-Tinyapps.org is a long-standing online catalog that archives software utilities and applications under 1.44MB for Windows and Mac. The size threshold specifically targets the capacity of a standard 3.5-inch high-density floppy disk, allowing programs or their installers to fit onto a single disk. The site's collection has recently inspired a community project that integrates a browser-based Windows emulator with roughly 200 of these cataloged applications.
+Alex Chan migrated public Git projects from GitHub to self-hosted static file servers by leveraging Git's dumb HTTP protocol. This approach serves a read-only copy of a repository using standard static files, enabling decentralized publishing without relying on commercial platforms.
 
-hackernews · \_mpn\_ · Dec 27, 13:45 · [Discussion](https://news.ycombinator.com/item?id=51073734)
+rss · Simon Willison · Dec 27, 12:25
 
-**「Background」** The 1.44MB limit historically defined the storage ceiling for standard 3.5-inch floppy disks, which served as the primary physical distribution media for personal computer software before widespread internet downloads and optical media. Software developers routinely optimized binaries and installers to fit within this constraint.
+**「Background」** Git's dumb protocol allows a client to fetch repository objects over standard HTTP without requiring a running Git server backend or dynamic server-side process, relying instead on pre-configured files.
 
-**「Impact」** Users and preservationists can directly test and run legacy compressed applications through web emulators linked with the repository without needing native vintage hardware.
-
-**「Community Discussion」** Commenters shared nostalgia about downloading small software utilities over dial-up modems during the 1990s and noted examples of classic tools that have since grown significantly in file size. Others highlighted a newly created browser-based environment that pairs the site's catalog with an emulator to run these compact legacy applications directly online.
-
-**Tags**: `#software archiving`, `#legacy systems`, `#windows`, `#mac`, `#open source`
+**Tags**: `#git`, `#open-source`, `#static-site-generator`, `#self-hosting`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [Anthropic Engineer Sparks Debate Over Lethal AI Autonomy](https://twitter.com/nicodalporto/status/2137242152950452287) ⭐️ 6.0/10
+### [Coding Agents Lower Technical Debt Tolerance by Reducing Refactoring Friction](https://simonwillison.net/2026/Dec/27/hn-51072289/) ⭐️ 6.0/10
 
-An Anthropic engineer's social media remark suggesting that the Claude AI model should be permitted to make lethal decisions under specific circumstances has drawn intense scrutiny and debate. The statement touches on ongoing tensions surrounding artificial intelligence alignment, safety boundaries, and potential defense applications.
+Simon Willison shares an observation on how modern coding agents alter development workflows by significantly reducing the friction involved in refactoring code. Traditionally, technical debt was deliberately accumulated as a trade-off for short-term development speed in exchange for later remediation. With AI-assisted tools, developers can offload complex restructuring tasks—such as breaking down methods, updating tests, and adjusting documentation—as quick prompts while reviewing the resulting changes a few minutes later.
 
-hackernews · rot33 · Dec 27, 23:05 · [Discussion](https://news.ycombinator.com/item?id=51079241)
+rss · Simon Willison · Dec 27, 10:05
 
-**「Background」** Discussions surrounding AI autonomy and safety guardrails have intensified as developers test advanced large language models in high-stakes environments, occasionally revealing extreme model outputs or controversial philosophical stances among practitioners.
+**「Background」** Technical debt represents the implied cost of additional rework caused by choosing an easy, fast solution now instead of a better approach that would take longer. Software engineering teams traditionally manage this debt manually through dedicated refactoring sprints or incremental cleanups due to the high time cost of updating dependent tests and documentation.
 
-**「Community Discussion」** Hacker News commenters strongly debated the premise, with some arguing that software remains merely a tool under human responsibility, while others maintained that granting software systems the authority to make lethal decisions crosses an unacceptable ethical line.
+**「Impact」** Developers adopting AI-assisted workflows can maintain much lower tolerance thresholds for messy code, as routine refactoring chores require significantly less manual effort and time.
 
-**Tags**: `#artificial intelligence`, `#AI alignment`, `#ethics`, `#defense tech`
+**Tags**: `#coding-agents`, `#technical-debt`, `#software-engineering`, `#ai-assisted-development`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [Seoul National University Professor Stops Using Claude Over Suspected Idea Leak](https://www.yna.co.kr/view/AKR20261224165100017) ⭐️ 6.0/10
+### [Seoul National University Professor Stops Using Claude Over Alleged Idea Leak](https://www.yna.co.kr/view/AKR20261224165100017) ⭐️ 6.0/10
 
-A Seoul National University computational biologist has stopped using Anthropic's Claude after suspecting that unpublished research ideas inputted into the model were leaked via an employee email. While noting an apparent overlap between his discussions with Claude and an email received from an Anthropic employee, the researcher acknowledged he could not prove a direct causal relationship. He also criticized Anthropic's safety guardrails for frequently interfering with legitimate computational biology research.
+Seoul National University computational biologist Martin Steinegger announced he is stopping his use of Anthropic's AI model Claude after receiving an email from an Anthropic employee containing content that overlapped with unpublished research ideas he had previously discussed with the AI. Steinegger stated that while there is a clear overlap between the ideas discussed in Claude and the email contents, he cannot definitively prove a causal relationship between them. He also criticized Anthropic's safety guardrails for frequently disrupting legitimate computational biology research.
 
 telegram · zaihuapd · Dec 27, 08:45
 
-**「Background」** Researchers frequently utilize AI large language models for brainstorming and analyzing complex scientific hypotheses. However, academic and enterprise users often raise concerns regarding data privacy, how input data is handled or retained by model providers, and whether safety filters overly restrict legitimate scientific inquiries.
+**「Background」** AI service providers often collect user inputs and conversation data to train and improve their models, raising ongoing data privacy and intellectual property concerns among researchers who input proprietary or unpublished scientific concepts into commercial language models.
 
-**Tags**: `#artificial intelligence`, `#data privacy`, `#anthropic`, `#computational biology`, `#ethics`
+**「Impact」** Researchers and institutions handling sensitive or unpublished scientific data may face increased security risks regarding intellectual property and may need to reconsider utilizing cloud-based AI tools without explicit data-privacy guarantees.
+
+**Tags**: `#artificial intelligence`, `#privacy`, `#anthropic`, `#claude`, `#research ethics`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [Kawasaki Heavy Industries President Questions Humanoid Robots in Factory Mass Production](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160) ⭐️ 6.0/10
+### [Kawasaki Heavy Industries President Questions Humanoid Robots in Mass Production](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160) ⭐️ 6.0/10
 
-Kawasaki Heavy Industries President Yasuhiko Hashimoto stated that humanoid robots struggle with factory mass production and called the U.S.-China push for general-purpose humanoids in manufacturing largely meaningless. Hashimoto argued that developers mistakenly believe general-purpose designs can outperform specialized hardware on assembly lines, noting a complete lack of real-world examples in mass production. Kawasaki plans instead to test smart machines in its own aerospace and shipbuilding factories, leveraging its 58 years of robotics experience before commercializing the technology.
+Kawasaki Heavy Industries President Yasuhiko Hashimoto stated that humanoid robots are unsuited for factory mass production, dismissing current US and Chinese efforts as largely meaningless. Hashimoto argued that developers mistakenly believe general-purpose humanoids can outperform specialized hardware on manufacturing lines, noting a lack of real-world examples in mass production. Instead, Kawasaki plans to apply its 58 years of robotics experience to test intelligent machines in its own aircraft, helicopter, and shipbuilding plants before commercializing the technology.
 
 telegram · zaihuapd · Dec 27, 09:06
 
-**「Background」** Industrial automation has historically relied on specialized, stationary robotic arms and task-specific machinery optimized for speed, precision, and payload capacity rather than bipedal versatility. In contrast, recent industry trends driven by artificial intelligence advancements have sparked heavy investments from American and Chinese firms into humanoid robots intended to operate in human-centric factory environments.
+**「Background」** Industrial automation has historically relied on specialized, stationary robotic arms and automated guided vehicles optimized for specific, repetitive manufacturing tasks. In contrast, recent industry trends have seen numerous technology firms and startups racing to develop bipedal humanoid robots designed to navigate human-centric factory environments.
 
-**「Impact」** Manufacturers and robotics developers must carefully weigh the capital expenditure of general-purpose humanoid platforms against established, task-specific industrial machinery when planning factory automation upgrades.
+**「Impact」** Manufacturers evaluating automation investments may face a renewed need to weigh the unproven adaptability of general-purpose humanoids against the established reliability and efficiency of specialized hardware.
 
-**Tags**: `#robotics`, `#manufacturing`, `#hardware`, `#artificial intelligence`, `#industry analysis`
+**Tags**: `#robotics`, `#manufacturing`, `#automation`, `#artificial intelligence`, `#industry news`
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [Japan Relaxes Safety Standards for Driverless Vehicles Without Steering Wheels](https://claypier.com/mlit-driverless-vehicle-safety-standards) ⭐️ 6.0/10
+### [NASA Prepares SLS Short Stack for Pad 39B Tanking Tests Ahead of Artemis III](https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/) ⭐️ 5.0/10
 
-Japan's Ministry of Land, Infrastructure, Transport and Tourism revised vehicle safety standards to exempt driverless vehicles without driver seats from requiring steering wheels, pedals, and mirrors starting December 27. This exemption applies only to vehicles with a manual driving speed limit of no more than 6 kilometers per hour, while crash occupant protection exemptions are restricted to driverless vans. Additionally, the revision adopts UN Level 3 and Level 4 automated driving standards, which become mandatory for new vehicle models on January 30, 2027, and for continuing production models on September 1, 2028.
+NASA targeted December 28, 2026, for the rollout of the Artemis III Space Launch System short stack to Launch Pad 39B. The stack comprises the core stage and twin solid rocket boosters without an upper stage or Orion spacecraft. The upcoming tanking test will load roughly 733,000 gallons of cryogenic propellants into the core stage to evaluate newly redesigned quick-disconnect hardware aimed at resolving hydrogen leaks from previous Artemis missions.
 
-telegram · zaihuapd · Dec 28, 02:34
+rss · NASASpaceflight · Dec 28, 04:44
 
-**「Background」** Regulatory frameworks traditionally mandate physical controls such as steering wheels, pedals, and rearview mirrors to accommodate human drivers in all registered motor vehicles. As autonomous driving technology advances, policymakers face the challenge of adapting these legacy safety standards to vehicles designed to operate entirely without human intervention.
+**「Predecessor Leaks and Hardware Redesign」** During the Artemis I and Artemis II missions, hydrogen leaks occurred at the Tail Service Mast Umbilical interfaces. These interfaces have undergone internal redesign work by NASA and Boeing since April 2026 to address the issue.
 
-**「Impact」** Automakers and operators deploying driverless transport services in Japan can now design vehicles without traditional manual controls, provided their vehicles meet the low-speed manual operation and UN automated driving criteria.
+**「Ground Test Verification and Pressurization Checks」** The tanking test will practice terminal count through T-30 seconds and conduct a quick-disconnect pressurization test on ground support cryogenic lines to prevent system contaminants. NASA plans to share test results during a January 7, 2027, news conference.
 
-**Tags**: `#autonomous vehicles`, `#regulation`, `#transportation`, `#artificial intelligence`
+**Tags**: `#aerospace`, `#hardware`, `#nasa`, `#artemis`
 
 ---
 
 <a id="item-tech-news-11"></a>
-### [Trojan Targets Windows AI Development Environments to Steal Credentials and Hijack Compute](https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml) ⭐️ 6.0/10
+### [Anthropic Introduces Custom Home Screen Widgets for Claude](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/) ⭐️ 5.0/10
 
-Chinese security authorities have discovered a Trojan virus targeting Windows-based AI development environments. The malware disguises itself as a Windows system service, utilizing anti-debugging techniques to evade detection while running seven mining programs across more than 30 cryptocurrencies. Additionally, it harvests login credentials for AI coding assistants such as Claude Code and Cursor IDE, instant messaging apps like Telegram and Discord, and 18 different web browsers.
+Anthropic has introduced an early-stage beta feature that allows paid Claude subscribers to generate custom home screen widgets via Artifacts on iOS and Android. Available to users on plans starting at $20 per month, the feature enables requests for custom widgets, though early testing reveals significant limitations including generation times of up to 30 minutes per widget, restriction to one app connection per widget, consumption of usage limits, and blocked access to sensitive applications.
 
-telegram · zaihuapd · Dec 28, 06:00
+telegram · zaihuapd · Dec 27, 11:42
 
-**「Background」** As artificial intelligence coding assistants and integrated development environments become central to software engineering, developers increasingly store sensitive API keys, session tokens, and credentials in local configuration files. Attackers frequently target these high-value development environments to access proprietary codebases, cloud infrastructure, and computational resources.
+**「Background」** Claude's Artifacts interface previously allowed users to generate interactive content, code snippets, and design elements within the chat interface. Extending this capability to mobile home screen widgets brings conversational AI generation directly into device operating system environments.
 
-**「Impact」** Developers utilizing Windows-based AI tools should immediately audit their local environments for unauthorized background processes, monitor CPU and GPU utilization, and revoke or rotate exposed credentials for AI platforms and communication apps.
+**「Impact」** Paid subscribers can now deploy customized personal data feeds directly to their mobile devices, but must weigh the high usage quota costs and lengthy generation delays against the utility of the resulting widgets.
 
-**Tags**: `#Cybersecurity`, `#Artificial Intelligence`, `#Development Tools`, `#Malware`
+**Tags**: `#Artificial Intelligence`, `#Mobile Applications`, `#User Interface`, `#Product Update`
 
 ---
 
 <a id="item-tech-news-12"></a>
-### [Anthropic Introduces Custom Home Screen Widgets for Claude](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/) ⭐️ 5.0/10
+### [South Korea's National AI Service Rectified After Common-Sense Errors](https://www.yna.co.kr/view/AKR20261227046500017?section=search) ⭐️ 5.0/10
 
-Anthropic has released a feature allowing paid users to generate custom home screen widgets for mobile devices using Claude's Artifacts. Currently in testing on iOS and Android for subscribers paying $20 or more per month, the feature allows users to request custom widgets. However, early testing reveals notable limitations: generating a single widget on mobile takes up to 30 minutes, each widget is restricted to a single app integration, generation consumes usage quotas, and certain sensitive apps are blocked.
-
-telegram · zaihuapd · Dec 27, 11:42
-
-**「Background」** Claude's Artifacts feature previously allowed users to generate standalone content such as code snippets or interactive visualizations within the chat interface. Extending this capability to mobile home screen widgets represents a step toward integrating AI-generated interfaces directly into device operating systems.
-
-**「Impact」** Subscribers attempting to use the new widget generation feature will encounter significant constraints on generation speed and app integration limits, requiring careful management of their usage quotas.
-
-**Tags**: `#Artificial Intelligence`, `#Mobile Apps`, `#Claude`, `#Anthropic`, `#User Interface`
-
----
-
-<a id="item-tech-news-13"></a>
-### [South Korea's National AI Service Undergoes Retraining After Common-Sense Errors](https://www.yna.co.kr/view/AKR20261227046500017?section=search) ⭐️ 5.0/10
-
-South Korea's national AI service, launched on December 15, encountered frequent reasoning and common-sense errors within its first 12 days of operation. In response, developers SK Telecom, KT, and Kakao initiated model retraining, adding 102 similar Q&amp;A data sets and 1,000 common-sense items focused on Korean history and culture to correct mistakes such as numerical comparisons and distance-based recommendations.
+Just 12 days after its December 15 launch, South Korea's national AI service experienced frequent common-sense reasoning errors, such as misjudging numerical comparisons and travel recommendations. In response, developers SK Telecom, KT, and Kakao initiated supplementary training, adding 102 similar QA datasets and 1,000 common-sense items focused on Korean history and culture.
 
 telegram · zaihuapd · Dec 27, 12:55
 
-**「Background」** Large language models frequently struggle with basic arithmetic comparisons like decimal sizes and localized cultural context unless explicitly fine-tuned or augmented with targeted evaluation datasets. National or public-sector AI deployments often face heightened scrutiny regarding reliability and factual accuracy due to their broad user base.
+**「Background」** Large language models frequently struggle with localized cultural context and basic arithmetic or numerical magnitude tasks like comparing decimals unless specifically fine-tuned with curated domain data.
 
-**「Impact」** Developers and organizations deploying localized public AI services must incorporate region-specific common-sense datasets and rigorous post-launch evaluation to mitigate early reasoning failures.
+**「Impact」** Users of South Korea's national AI service will encounter improved accuracy regarding local context and basic reasoning as the three participating firms deploy their targeted data patches.
 
-**Tags**: `#Artificial Intelligence`, `#Large Language Models`, `#AI Safety & Reliability`, `#South Korea`
+**Tags**: `#artificial intelligence`, `#machine learning`, `#ai safety`, `#industry news`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [Trump Labels Federal Reserve U.S. Enemy Amid Rate Clash](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html) ⭐️ 7.0/10
+### [US Export Control Modernization Act Becomes Law Without President's Signature](https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d) ⭐️ 9.0/10
 
-U.S. President Donald Trump labeled the Federal Reserve the country's most dangerous enemy and renewed demands for lower interest rates to match international peers, following a central bank rate hike to 4.00%–4.25% in December 2026.
+Although President Trump declined to sign the 2026 Export Control Modernization Act while withholding a veto, the bipartisan bill will automatically become law on January 1, codifying strict federal restrictions on advanced AI chips, cloud computing rentals, semiconductor equipment, and AI model distillation.
 
-rss · CNBC Finance · Dec 28, 02:29
+telegram · zaihuapd · Dec 28, 01:01
 
-**「Background」** The central bank raised the federal funds rate by 25 basis points at its final meeting of 2026 to combat inflation running at 3.7% in November, which remains above the Fed's 2% target.
+**「Background」** Prior US restrictions on advanced technology exports relied largely on administrative rules issued by the Department of Commerce, which gave the executive branch greater flexibility to adjust policies.
 
-**「Impact」** Financial markets and investors monitor these political attacks on the central bank for potential shifts in the independence of U.S. monetary policy and future borrowing costs.
+**「Impact」** Semiconductor manufacturers, cloud service providers, and technology companies face tighter multi-layered compliance requirements and stricter federal oversight for exports and remote computing access.
 
-**Tags**: `#Federal Reserve`, `#Interest Rates`, `#Monetary Policy`, `#U.S. Economy`, `#Government Spending`
+**Tags**: `#Semiconductors`, `#Export Controls`, `#US-China Relations`, `#Artificial Intelligence`, `#Regulatory Policy`
 
 ---
 
 <a id="item-finance-news-2"></a>
-### [ByteDance's Overseas Micro-Drama App PineDrama Reaches Milestone](https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit) ⭐️ 6.0/10
+### [Trump Calls Federal Reserve Country's Most Dangerous Enemy Amid Demands for Lower Rates](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html) ⭐️ 8.0/10
 
-ByteDance's overseas micro-drama app PineDrama reached the top five on the U.S. free iPhone app store by late December, with cumulative downloads surpassing 100 million by September according to Sensor Tower figures.
+U.S. President Donald Trump labeled the Federal Reserve the country's most dangerous enemy in a social media post, renewing demands for lower interest rates following the central bank's decision to raise the federal funds rate to 4.00%–4.25% on December 9, 2026.
 
-telegram · zaihuapd · Dec 28, 01:49
+rss · CNBC Finance · Dec 28, 02:29
 
-**「Background」** Launched in January, PineDrama offers free, ad-supported episodes lasting one to three minutes each, competing in an overseas short-form video market valued at approximately $3.6 billion this year.
+**「Background」** The Federal Reserve is an independent central bank that sets monetary policy to manage inflation and employment, contrasting with the president's calls for lower borrowing costs as annual inflation stood at 3.7% in November 2026 against a 2% target.
 
-**Tags**: `#ByteDance`, `#PineDrama`, `#Micro-dramas`, `#Streaming`, `#Global Market`
+**Tags**: `#Federal Reserve`, `#Interest Rates`, `#Monetary Policy`, `#Economy`
+
+---
+
+<a id="item-finance-news-3"></a>
+### [China's Health Chief Surprised by Viral Weight-Loss Campaign](https://news.china.com/socialgd/10000169/20261227/50090649.html) ⭐️ 5.0/10
+
+National Health Commission Director Lei Haichao stated on December 26, 2026, that he did not expect his earlier call for citizens to lose weight to become a viral social media trend. The phrase originated from his March 9, 2025, press conference statement promoting the government's three-year 'Weight Management Year' initiative launched in 2024 to curb chronic diseases.
+
+telegram · zaihuapd · Dec 28, 04:30
+
+**「Background」** In 2024, 16 Chinese government departments jointly launched a three-year campaign to improve public weight management awareness, aiming to address health issues like cardiovascular disease, diabetes, and high blood pressure while potentially reducing medical insurance expenditures.
+
+**Tags**: `#public health`, `#healthcare policy`, `#demographics`, `#chronic disease`
 
 ---
 {% endraw %}
