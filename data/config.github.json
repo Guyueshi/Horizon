@@ -70,7 +70,7 @@
     "hackernews": {
       "enabled": true,
       "fetch_top_stories": 30,
-      "min_score": 150,
+      "min_score": 300,
       "profile": "tech-news"
     },
     "rss": [
